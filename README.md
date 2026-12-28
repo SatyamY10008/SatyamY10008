@@ -1,67 +1,29 @@
-# Hey, I'm Satyam Yadav
+# Hi, I'm Satyam Yadav
 
-**Solar Data Engineering | Data Analytics | Forecasting & Reporting Automation**
+Electronics engineer working across data analysis, SCADA reporting and embedded systems.
 
-## About Me
+At CHINT, Bengaluru, I prepare solar plant performance and generation forecast reports for the Kowhai Park Solar Farm in New Zealand. My work includes cleaning and checking weather data from 5 monitoring systems (around 155,000 records) and publishing dashboards that help the team track plant output.
 
-I work on data analysis, forecasting, and reporting workflows in the solar energy domain. My current work involves processing weather station and solar plant datasets, transforming time-series data, working with SQL Server, and building reporting workflows to make operational data easier to analyze and use.
+Before this, I built sensor-based devices, wrote firmware for them, and worked on PCB layouts. I am now looking for a data analyst or electronics role where I can use both sides of my experience.
 
-I use Python, SQL, Power BI, Excel, and Power Query to clean and transform data, prepare datasets for analysis, and support forecasting and report generation. I also work with time-interval data, including converting one-minute measurements into fifteen-minute intervals and organizing data from multiple sources.
+## What I work with
 
-My background is in Electronics and Communication Engineering, which gives me a foundation in instrumentation, sensors, and electrical systems. I am building on that foundation through practical experience with solar energy data, analytics, and reporting systems.
+**Data analysis and reporting:** SQL, Python, Excel, Power Query, Power BI, Metabase, dashboard design, time series analysis
 
-### What I Work On
+**Databases and ETL:** SQL Server, SSMS, SSIS, data cleaning, data checking, data loading
 
-- **Forecasting:** Working with time-series data and forecasting workflows.
-- **Data Processing:** Cleaning, transforming, combining, and validating datasets.
-- **SQL & Databases:** Querying and managing analytical data using SQL Server.
-- **Power BI & Excel:** Preparing data for reporting, dashboards, and performance analysis.
-- **Reporting Automation:** Working on Python-based reporting workflows and automated report generation.
-- **Solar Analytics:** Working with weather station measurements, irradiation data, and solar plant performance information.
+**SCADA and plant monitoring:** SCADA, solar plant monitoring, weather monitoring systems, performance reporting, generation forecasting
 
-## Technical Skills
+**Embedded and electronics:** Arduino, ESP32, STM32, firmware, sensor integration, PCB design (KiCad), UART, SPI, I2C, MQTT
 
-**Programming:** Python, SQL, C++, Java
+**Tools:** GitHub, MATLAB, LTspice, Linux
 
-**Data Analysis:** Pandas, NumPy, Data Cleaning, Exploratory Data Analysis, Time-Series Data Processing
+## Projects
 
-**Business Intelligence & Reporting:** Power BI, Microsoft Excel, Power Query, Data Visualization, KPI Reporting
+- **Aqua Check** — a device that checks water pH, turbidity and temperature and sends readings over MQTT. Communication speed improved by 20%, with 99.5% uptime.
+- **Arduino Humanoid Robot** — a robot that moves through hand gestures and servo motors, with motor response made 15% faster.
 
-**Databases:** Microsoft SQL Server, SQL Server Management Studio (SSMS), MySQL
+## Connect with me
 
-**Data Engineering:** Data Transformation, Data Validation, ETL Workflows, Data Integration, Reporting Automation
-
-**Forecasting & Analytics:** Time-Series Analysis, Forecasting Workflows, Performance Analysis
-
-**Tools & Platforms:** Git, GitHub, Linux, Docker
-
-**Domain Knowledge:** Solar Energy Data, Weather Station Data, Irradiance Analysis, Solar Plant Performance Reporting
-
-## Technologies I Use
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-</p>
-
-
-## Current Focus
-
-- Improving forecasting and time-series analysis workflows.
-- Developing reliable data transformation and validation processes.
-- Working with Power BI and SQL Server for analytical reporting.
-- Improving Python-based reporting automation.
-- Building practical data engineering and analytics skills through real-world work.
-
-## Let's Connect
-
-I am interested in data engineering, analytics, forecasting, business intelligence, and reporting automation opportunities.
-
-- GitHub:  [SatyamY10008](https://github.com/SatyamY10008)
-- LinkedIn: ((https://www.linkedin.com/in/satyamyadav1213/))
-- Email: satyadav1213@gmail.com 
-
+- LinkedIn: https://www.linkedin.com/in/satyamyadav1213/
+- Email: satyadav1213@gmail.com
